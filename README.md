@@ -2,7 +2,7 @@
 
 **Reinforcement learning for modular building generation in urban context.**
 
-Module Lab explores how a learned policy can assemble polygonal rooms and vertically aligned circulation cores inside a site boundary. A Python geometry engine checks candidate placements, a PyTorch actor-critic selects actions, and a browser interface shows the resulting massing, floor plans, and training telemetry.
+Module Lab explores how a learned policy can assemble polygonal rooms and vertically aligned circulation cores inside a site boundary. A Python geometry engine checks candidate placements, a PyTorch actor-critic selects actions, and a browser interface shows the resulting massing, floor plans, and training telemetry. See the [**Module Lab project page**](https://guzel-hairdressers.github.io/module-lab/) for interactive diagrams and media studies.
 
 ![Module Lab interface with urban context, generated massing, floor plans, and reward history](docs/media/interface.jpg)
 
@@ -34,9 +34,23 @@ The material study is a presentation visualization. The live generator produces 
 - **Reusable layouts:** extracts adjacency graphs and merges repeated neighboring modules using a BPE-inspired vocabulary procedure.
 - **Interactive inspection:** compares a 3D Three.js urban context view with 2D floor plans, reward curves, and training telemetry.
 
+## Technical architecture
+
+![Module Lab relational RL pipeline and native C11 geometry engine](docs/media/method-architecture.png)
+
 ## Diagnostics
 
 ![Diagnostics showing reward components, episode history, runtime health, and module vocabulary](docs/media/diagnostics.jpg)
+
+## Acknowledgements
+
+This prototype is inspired by [**lab-eds**](https://lab-eds.org/) ([Daniel Koehler](https://lab-eds.org/people) and [Rasa Navasaityte](https://lab-eds.org/people)), especially [*Maison Partino*](https://lab-eds.org/work/maison-partino) on reinforcement-learning assembly of prefabricated building parts and [*Daylight as Form*](https://lab-eds.org/work/daylight-as-form) on urban daylight typologies. Urban parcel geometry is derived from [OpenStreetMap contributors](https://www.openstreetmap.org/copyright).
+
+| [*Maison Partino*](https://lab-eds.org/work/maison-partino) (2019) · Rasa Navasaityte / lab-eds, Prague Biennale | [*Daylight as Form*](https://lab-eds.org/work/daylight-as-form) (2026) · Daniel Koehler / lab-eds, UT Austin |
+|---|---|
+| ![Maison Partino reinforcement-learning part assembly study by lab-eds](docs/media/ack-labeds-partino.webp) | ![Daylight as Form architectural section study by lab-eds](docs/media/ack-labeds-daylight.webp) |
+
+*Precedent images &copy; lab-eds, reproduced with attribution.*
 
 ---
 
